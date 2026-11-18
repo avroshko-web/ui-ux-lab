@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120">
+  <g transform="translate(62, 60)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#0B1914" stroke-width="6" stroke-opacity="0.15"/>
+    <path d="M 25.46 -25.46 A 36 36 0 1 0 25.46 25.46" fill="none" stroke="#0B1914" stroke-width="6" stroke-linecap="round"/>
+    <path d="M -14 12 C -16 -8, 2 -18, 12 -14 C 15 2, 1 16, -14 12 Z" fill="#0B1914"/>
+    <line x1="-10" y1="8" x2="7" y2="-9" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="13" cy="-13" r="6" fill="#0B1914"/>
+  </g>
+  <text x="120" y="65" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0B1914">FloraCare</text>
+  <text x="122" y="88" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2" fill="#475569">SMART PLANT ASSISTANT</text>
+</svg>
