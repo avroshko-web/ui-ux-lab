@@ -15,6 +15,7 @@ lab-03/
 ├── user-flow-2-add-plant.png  # Діаграма User Flow 2: додавання рослини з пресету
 ├── user-flow-3-journal.png    # Діаграма User Flow 3: журнал підживлень колекції
 └── states-empty-error.png     # Дизайн-макети граничних станів (Empty & Error States)
+```
 
 ---
 
