@@ -7,15 +7,14 @@
 
 ```text
 lab-04/
-├── README.md                        # Опис практичної роботи та специфікація сітки
-├── wireframe-1-dashboard-8pt.png    # Lo-Fi вайрфрейм головного монітора з 8pt сіткою
-├── wireframe-2-plants-catalog.png   # Lo-Fi вайрфрейм каталогу колекції рослин
-├── wireframe-3-plant-detail.png     # Lo-Fi вайрфрейм картки рослини та журналу догляду
-├── wireframe-4-add-plant-form.png   # Lo-Fi вайрфрейм форми додавання рослини
-├── wireframe-5-overwatering-modal.png # Lo-Fi вайрфрейм модального попередження
-├── layout-6-responsive.png          # Адаптивна перебудова Desktop (1440px) vs Mobile (390px)
-└── layout-7-f-pattern.png           # Траєкторія сканування інтерфейсу за F-патерном
-```[cite: 7, 9]
+├── README.md                              # Опис практичної роботи та специфікація сітки
+├── wireframe-1-dashboard-8pt.png          # Lo-Fi вайрфрейм головного монітора з 8pt сіткою
+├── wireframe-2-plants-catalog.png         # Lo-Fi вайрфрейм каталогу колекції рослин
+├── wireframe-3-plant-detail.png           # Lo-Fi вайрфрейм картки рослини та журналу догляду
+├── wireframe-4-add-plant-form.png         # Lo-Fi вайрфрейм форми додавання рослини
+├── wireframe-5-overwatering-modal.png     # Lo-Fi вайрфрейм модального попередження
+├── layout-6-responsive.png                # Адаптивна перебудова Desktop (1440px) vs Mobile (390px)
+└── layout-7-f-pattern.png                 # Траєкторія сканування інтерфейсу за F-патерном
 ```
 
 ---
